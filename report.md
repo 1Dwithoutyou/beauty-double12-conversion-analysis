@@ -169,7 +169,7 @@
 
 ## 9. 代码与运行说明
 
-代码仓库：`（提交前填写 Gitee 仓库链接）`
+代码仓库：https://github.com/1Dwithoutyou/beauty-double12-conversion-analysis
 
 环境要求：Python 3.12，依赖见 `requirements.txt`（pandas 3.1.2、matplotlib 3.11.2、numpy 2.6.0）。
 
