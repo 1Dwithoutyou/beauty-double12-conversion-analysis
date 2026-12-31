@@ -4,6 +4,7 @@
 __pycache__/
 *.pyc
 .pip_tmp/
+.test_*.docx
 
 # 原始数据与运行产物（报告 PDF 单独提交，不进公开仓库）
 data/*.csv
