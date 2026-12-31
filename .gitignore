@@ -1,0 +1,10 @@
+# 环境与 IDE
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.pip_tmp/
+
+# 原始数据与清洗后大数据文件（由 README 说明下载与生成方式）
+data/*.csv
+output/tables/cleaned_behavior.csv
