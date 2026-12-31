@@ -10,3 +10,4 @@ __pycache__/
 data/*.csv
 output/
 report.*
+report_final.docx
